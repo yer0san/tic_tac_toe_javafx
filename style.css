@@ -1,0 +1,31 @@
+.root {
+    -fx-background-color: linear-gradient(to bottom, #1f1f2e, #2b2b45);
+}
+
+.button {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 15;
+    -fx-background-color: #f5f5f5;
+    -fx-border-color: #999;
+    -fx-border-radius: 15;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #dddddd;
+}
+
+.x-cell {
+    -fx-text-fill: #e74c3c; /* RED X */
+}
+
+.o-cell {
+    -fx-text-fill: #2ecc71; /* GREEN O */
+}
+
+.label {
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
